@@ -1,1 +1,1 @@
-
+Para que "juego phyton final" funcione con las imagenes proporcionadas se debe crear 2 carpetas. Primero se debe crear una carpeta que debe contener el juego, luego, adentro de ésta carpeta se debe crear una carpeta llamada "fondos". Por último adentro  carpeta "fondos" se de poner las imágenes proporcionadas.
